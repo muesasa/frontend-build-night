@@ -1,0 +1,274 @@
+/* global rules */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* start nav */
+
+nav {
+    background-color: #1d5fd6;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* end nav */
+
+/* start header-home */
+.header-home {
+    background: linear-gradient(90deg, #1d5fd6 0%, #1b7c8c 55%, #1d8a45 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    height: 400px;
+    letter-spacing: 1px;
+}
+
+.header-home h1 {
+    margin-bottom: 20px;
+    margin-top: 50px;
+}
+
+.header-home p {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.header-home h5 {
+    margin-bottom: 20px;
+}
+
+.header-home a {
+    background-color: #f4b400;
+    padding: 10px 15px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: #111827;
+}
+
+/* end header-home */
+
+/* start main section */
+
+.main-section {
+    background-color: #efefef;
+    color: #111827;
+    display: flex;
+    height: 850px;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.Schedule {
+    width: 55%;
+}
+
+.Schedule h3 {
+    font-size: 25px;
+    padding-top: 50px;
+    margin-left: 90px;
+}
+
+.Schedule p {
+    margin: 20px 10px 20px 90px;
+    padding: 15px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    border-left: 4px solid #2e8b57;
+}
+
+.Good {
+    height: 180px;
+    width: 240px;
+    background-color: #ffffff;
+    border-top: 4px solid #f4b400;
+    margin-top: 55px;
+    margin-left: 60px;
+    padding-left: 20px;
+    padding-top: 15px;
+    border-radius: 5px;
+}
+
+.Good ul {
+    margin-top: 10px;
+    margin-left: 18px;
+}
+
+.Speakers {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    width: 55%;
+    margin-top: 25px;
+    margin-left: 90px;
+}
+
+.Speakers h3 {
+    width: 100%;
+    font-size: 25px;
+    margin-bottom: 10px;
+    padding-bottom: 4px;
+}
+
+.Speakers div {
+    background-color: #ffffff;
+    color: #111827;
+    height: 75px;
+    margin-right: 15px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 15px;
+    border-radius: 5px;
+}
+
+.Speakers div p {
+    padding-top: 4px;
+    color: #4b5563;
+}
+
+.Speakers .speakerone,
+.Speakers .speakertwo {
+    width: 45%;
+}
+
+.Speakers .speakerthree {
+    width: 92%;
+    margin-right: 0;
+}
+
+/* end main section */
+
+.section-three {
+    width: 30%;
+    margin: 30px auto;
+    text-align: center;
+    color: #111827;
+}
+
+.section-three h2 {
+    margin-bottom: 10px;
+}
+
+.section-three p {
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+    color: #4b5563;
+}
+
+.section-three a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #1d5fd6;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.section-four {
+    background-color: #efefef;
+    color: #111827;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.section-four .divone,
+.section-four .divtwo {
+    background-color: #ffffff;
+    margin: 70px 25%;
+    height: 200px;
+    padding-top: 40px;
+    border-radius: 5px;
+}
+
+.section-four img {
+    height: 140px;
+    width: 140px;
+    border-radius: 70px;
+    margin-left: 30px;
+    margin-right: 30px;
+    background-color: #1d5fd6;
+    float: left;
+}
+
+.section-four .divone h3,
+.section-four .divtwo h3 {
+    padding-top: 5px;
+    margin-bottom: 5px;
+}
+
+.section-four .divone p {
+    letter-spacing: 1px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.section-four .divone p:nth-of-type(1) {
+    color: #1d5fd6;
+}
+
+.section-four .divone a,
+.section-four .divtwo button {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #1d5fd6;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+
+.section-four .clear {
+    clear: both;
+}
+
+.section-four .divtwo {
+    background-color: #ffffff;
+    margin-top: -35px;
+    height: 300px;
+}
+
+.section-four .divtwo h3 {
+    padding-left: 30px;
+    margin-top: -25px;
+}
+
+.section-four .divtwo label {
+    font-size: 20px;
+    display: inline-block;
+    margin-bottom: 4px;
+    color: #111827;
+}
+
+.section-four .divtwo input,
+textarea {
+    width: 90%;
+    border-radius: 5px;
+    border: 1px solid #d1d5db;
+    background-color: #f9fafb;
+    color: #111827;
+    padding: 5px;
+    margin: 0px 10px;
+}
+
+.section-four .divtwo textarea {
+    height: 80px;
+}
+
+.section-four .divtwo button {
+    border: none;
+    margin-left: 25px;
+}
